@@ -1,9 +1,9 @@
 # **RDBMS4C**
-## Copyright (C) 2010 Szabolcs Kiss
+### Copyright (C) 2010 Szabolcs Kiss
 
 ### _Embedded, in memory database designed for C developers_
 
-# Learn more from reference guide: /doc/reference_guide.pdf
+### Learn more from reference guide: /doc/reference_guide.pdf
 
 * ### C API
 * ### NOSQL
@@ -19,4 +19,4 @@
 * ### Data safety
 * ### String support
 
-**# Deoxyribonucleic acid (DNA) APIs**
+###  Deoxyribonucleic acid (DNA) APIs
